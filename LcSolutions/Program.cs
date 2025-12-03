@@ -1,4 +1,9 @@
+﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.DependencyInjection;
+using LcSolutions.Data;
 var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddDbContext<LcSolutionsContext>(options =>
+    options.UseSqlServer(builder.Configuration.GetConnectionString("LcSolutionsContext") ?? throw new InvalidOperationException("Connection string 'LcSolutionsContext' not found.")));
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();

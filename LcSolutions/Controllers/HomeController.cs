@@ -1,5 +1,5 @@
 ﻿using System.Diagnostics;
-using LcSolutions.Models;
+using LcSolutions.Models.ViewModels;
 using Microsoft.AspNetCore.Mvc;
 
 namespace LcSolutions.Controllers

@@ -1,4 +1,4 @@
-namespace LcSolutions.Models
+namespace LcSolutions.Models.ViewModels
 {
     public class ErrorViewModel
     {
